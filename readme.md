@@ -10,7 +10,7 @@ This project aims to analyze the rental property market in Hyderabad by scraping
 -   **URL:** `https://housing.com/rent/flats-for-rent-in-hyderabad-telangana-P679xe73u28050522`
 -   **Note:** The scraping was performed responsibly with delays between requests to avoid overloading the server.
 
-## Project Structure
+## Project Structure - 
 
 -   `web_scraping_main.ipynb`: The Python script used to scrape rental listings from 100 pages of the website.
 -   `Hyderabad_Rental_Analysis.ipynb`: A Jupyter Notebook containing the data cleaning, exploratory data analysis (EDA), and visualizations.
