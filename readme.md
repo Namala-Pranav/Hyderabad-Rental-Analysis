@@ -1,6 +1,6 @@
 # Price and Availability Analysis of Rental Properties in Hyderabad
 
-## Project Overview
+## Project Overview - 
 
 This project aims to analyze the rental property market in Hyderabad by scraping data from housing.com. The analysis covers key factors influencing rental prices, such as location, property size (Area), number of rooms (BHK), and furnishing status. The entire pipeline includes web scraping, data cleaning, exploratory data analysis (EDA), and visualization.
 
